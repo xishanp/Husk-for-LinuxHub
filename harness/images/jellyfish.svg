@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 780" fill="none">
+  <defs>
+    <radialGradient id="halo" cx="50%" cy="40%" r="52%">
+      <stop offset="0" stop-color="#ff7a52" stop-opacity=".46"/>
+      <stop offset=".45" stop-color="#dc213c" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#dc213c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bell" x1="190" y1="86" x2="710" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc9ae"/>
+      <stop offset=".26" stop-color="#ff8058"/>
+      <stop offset=".58" stop-color="#f23b41"/>
+      <stop offset="1" stop-color="#931431"/>
+    </linearGradient>
+    <linearGradient id="bellInner" x1="450" y1="86" x2="450" y2="388" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffe6d8" stop-opacity=".5"/>
+      <stop offset=".55" stop-color="#ff8a63" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#6f0f24" stop-opacity=".34"/>
+    </linearGradient>
+    <linearGradient id="tent" x1="450" y1="320" x2="450" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9670" stop-opacity=".95"/>
+      <stop offset=".42" stop-color="#f04a4a" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#c21f3e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blurBig" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="blurMid" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="blurSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="450" cy="300" rx="400" ry="290" fill="url(#halo)"/>
+
+  <!-- tentacles -->
+  <g stroke="url(#tent)" stroke-linecap="round" fill="none">
+    <path d="M392 336 C364 408 432 440 398 508 C366 572 428 602 400 676" stroke-width="28"/>
+    <path d="M508 336 C536 408 468 440 502 508 C534 572 472 602 500 676" stroke-width="28"/>
+    <path d="M450 338 C444 414 474 456 450 528 C428 592 466 632 450 706" stroke-width="20"/>
+    <path d="M322 336 C296 396 352 436 314 498 C280 552 330 592 302 650" stroke-width="15"/>
+    <path d="M578 336 C604 396 548 436 586 498 C620 552 570 592 598 650" stroke-width="15"/>
+    <path d="M252 332 C232 386 274 420 244 474 C216 524 254 558 234 606" stroke-width="11"/>
+    <path d="M648 332 C668 386 626 420 656 474 C684 524 646 558 666 606" stroke-width="11"/>
+    <path d="M418 342 C402 396 426 432 404 480" stroke-width="9" opacity=".75"/>
+    <path d="M482 342 C498 396 474 432 496 480" stroke-width="9" opacity=".75"/>
+  </g>
+
+  <!-- bell glow -->
+  <path d="M150 300 C150 165 275 78 450 78 C625 78 750 165 750 300 C742 334 712 352 682 336 C660 372 602 374 578 340 C558 380 500 384 476 346 C460 384 418 386 398 348 C378 386 320 382 300 344 C276 378 218 374 198 338 C170 352 156 332 150 300 Z" fill="#fd4d28" opacity=".6" filter="url(#blurBig)"/>
+
+  <!-- bell -->
+  <path d="M150 300 C150 165 275 78 450 78 C625 78 750 165 750 300 C742 334 712 352 682 336 C660 372 602 374 578 340 C558 380 500 384 476 346 C460 384 418 386 398 348 C378 386 320 382 300 344 C276 378 218 374 198 338 C170 352 156 332 150 300 Z" fill="url(#bell)"/>
+  <path d="M150 300 C150 165 275 78 450 78 C625 78 750 165 750 300 C742 334 712 352 682 336 C660 372 602 374 578 340 C558 380 500 384 476 346 C460 384 418 386 398 348 C378 386 320 382 300 344 C276 378 218 374 198 338 C170 352 156 332 150 300 Z" fill="url(#bellInner)"/>
+  <!-- rim stroke -->
+  <path d="M150 300 C150 165 275 78 450 78 C625 78 750 165 750 300 C742 334 712 352 682 336 C660 372 602 374 578 340 C558 380 500 384 476 346 C460 384 418 386 398 348 C378 386 320 382 300 344 C276 378 218 374 198 338 C170 352 156 332 150 300 Z" stroke="#ffd8c4" stroke-opacity=".38" stroke-width="2.5"/>
+
+  <!-- glossy dome highlight -->
+  <path d="M218 262 C240 168 324 112 440 106 C356 128 288 178 260 256 C250 288 224 292 218 262 Z" fill="#fff" opacity=".34" filter="url(#blurMid)"/>
+  <path d="M520 104 C590 116 652 158 684 222 C650 176 592 138 520 104 Z" fill="#ffe3d4" opacity=".3" filter="url(#blurSoft)"/>
+
+  <!-- scallop rim light -->
+  <g stroke="#ffe0cf" stroke-opacity=".5" stroke-width="3" stroke-linecap="round" filter="url(#blurSoft)">
+    <path d="M196 336 C216 366 268 370 296 342"/>
+    <path d="M302 344 C320 376 374 380 396 346"/>
+    <path d="M402 348 C420 380 458 378 474 346"/>
+    <path d="M480 346 C502 378 554 374 576 342"/>
+    <path d="M584 342 C606 370 656 364 680 336"/>
+  </g>
+
+  <!-- inner nuclei glints -->
+  <g fill="#ffd9c7" filter="url(#blurSoft)">
+    <ellipse cx="356" cy="200" rx="36" ry="46" opacity=".3"/>
+    <ellipse cx="512" cy="158" rx="22" ry="28" opacity=".22"/>
+  </g>
+
+  <!-- bubbles -->
+  <g fill="#ffb391">
+    <circle cx="176" cy="150" r="7" opacity=".42"/>
+    <circle cx="212" cy="106" r="4" opacity=".34"/>
+    <circle cx="722" cy="128" r="9" opacity=".36"/>
+    <circle cx="766" cy="188" r="5" opacity=".3"/>
+    <circle cx="664" cy="88" r="4" opacity=".32"/>
+    <circle cx="106" cy="226" r="4" opacity=".24"/>
+  </g>
+</svg>
