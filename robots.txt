@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xishanp.github.io/Husk-for-LinuxHub/sitemap.xml
